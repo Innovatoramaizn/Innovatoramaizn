@@ -7,7 +7,7 @@
 I design and build digital products that solve real problems — from the first idea and interface to a working product.
 
 <p>
-  <a href="https://github.com/amaizn-dev"><img src="https://img.shields.io/badge/GitHub-amaizn--dev-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
+  <a href="https://github.com/Innovatoramaizn"><img src="https://img.shields.io/badge/GitHub-amaizn--dev-181717?style=for-the-badge&logo=github" alt="GitHub profile" /></a>
   <a href="mailto:amaizn234@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://linkedin.com/in/shaibu-abdulazeez819a76429"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
 </p>
